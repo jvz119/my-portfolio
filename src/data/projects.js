@@ -1,0 +1,6 @@
+export const projects = [
+  { title: "To-Do Application", file: "todo-app", stack: ["React-vite","Node","Express","MySQL"], desc: "Full-stack task manager with a frontend, API and database.", img: "/assets/todo.png", demo: "https://simple-todo-dxup.onrender.com/", code: "https://github.com/jvz119/todo" },
+  { title: "E-Commerce Website", file: "ecommerce", stack: ["HTML5","CSS3","Vanilla JS"], desc: "Responsive online perfume store with product listing and cart.", img: "/assets/e-commerce.png", demo: "https://e-commerce-omega-taupe-28.vercel.app", code: "https://github.com/jvz119/e-commerce" },
+  { title: "Apple Page (React)", file: "apple-react", stack: ["React", "CSS"], desc: "Apple product page rebuilt as reusable React components.", img: "/assets/apple-react.png", demo: "https://react-apple-liart.vercel.app", code: "https://github.com/jvz119/react-apple" },
+  { title: "Final Project (in progress)", file: "final-project", stack: ["FYP"], desc: "Full stack", img: "", demo: "", code: "" },
+];
